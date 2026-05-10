@@ -1,0 +1,12 @@
+name: Addon_LG
+version: 1.0
+author: Inno
+main: fr.inno.addonlg.Main
+api-version: 1.21
+
+softdepend: [WereWolfPlugin]
+
+commands:
+  lg:
+    description: Commande principale Addon LG
+    usage: /lg [alerte|hurler|color|rolesinfos|page]

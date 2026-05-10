@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <copy file="C:\Users\Utilisateur\IdeaProjects\PluginAddonLG\target/AddonLG-1.0.jar" todir="C:\Users\Utilisateur\Desktop\serveur local\plugins" />
+  </target>
+</project>

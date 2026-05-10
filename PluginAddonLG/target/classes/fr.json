@@ -1,0 +1,25 @@
+{
+  "addonlg": {
+    "addon": {
+      "main": "Addon LG"
+    },
+    "role": {
+      "axolotl": {
+        "display": "Axolotl",
+        "description": "Vous êtes un Axolotl. Vous bénéficiez de Water Breathing et de Résistance durant la journée."
+      },
+      "chat": {
+        "display": "Chat",
+        "description": "Vous êtes un Chat. Vous bénéficiez de Night vision, Speed le jour et vous avez une seconde vie."
+      },
+      "tompouce": {
+        "display": "Tom Pouce",
+        "description": "Lorsque vous passez sous 5 coeurs, vous rétrécissez et perdez 3 coeurs max pendant 6 minutes."
+      },
+      "alerteur": {
+        "display": "Loup Alerteur",
+        "description": "Une fois par épisode, ciblez un joueur avec /lg alerte [Pseudo] et restez 3 minutes à proximité pour révéler son rôle à un loup aléatoire. Si la cible est un loup, le rôle affiché sera masqué."
+      }
+    }
+  }
+}
